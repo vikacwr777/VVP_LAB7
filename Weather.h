@@ -12,12 +12,20 @@ private:
 	double windSpeed; // 4.27
 	int clouds; // 100
 public:
-	Weather(const std::string& city,
-		double lon,
-		double lat,
-		double temperature,
-		const std::string& weather,
-		double windSpeed,
-		int clouds);
+    inline Weather(const std::string& city,
+        double lon,
+        double lat,
+        double temperature,
+        const std::string& weather,
+        double windSpeed,
+        int clouds)
+        : city(city)
+        , lon(lon)
+        , lat(lat)
+        , temperature(temperature)
+        , weather(weather)
+        , windSpeed(windSpeed)
+        , clouds(clouds) {
+    };
 };
 
